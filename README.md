@@ -2,7 +2,11 @@
 
 # Hola, soy Sonia
 
-Soy desarrolladora frontend en Tenerife. Me apasiona crear webs y aplicaciones. He trabajado en SPAs y ahora trabajo con microfrontends usando React y TypeScript. Estoy preparando un portfolio nuevo; mientras tanto, aquí puedes ver algunos de mis proyectos.
+Soy desarrolladora frontend en Tenerife. Me apasiona crear webs y aplicaciones. He trabajado en SPAs y estoy preparando un portfolio nuevo.
+
+## En qué estoy trabajando
+
+Ahora estoy haciendo prácticas de frontend. Trabajo con **microfrontends** y uso **React, TypeScript, Umi, Ant Design y Git con Gitea**.
 
 ## Proyectos destacados
 

@@ -2,7 +2,11 @@
 
 # Hi, I’m Sonia
 
-I’m a frontend developer based in Tenerife. I love building websites and web apps. I’ve worked on SPAs and I’m currently working with microfrontends using React and TypeScript. I’m putting together a new portfolio; in the meantime, you can find some of my projects here.
+I’m a frontend developer based in Tenerife. I love building websites and web apps. I’ve worked on SPAs and I’m putting together a new portfolio.
+
+## What I’m working with
+
+I’m currently doing a frontend internship, working with **microfrontends** and using **React, TypeScript, Umi, Ant Design, and Git with Gitea**.
 
 ## Featured projects
 
