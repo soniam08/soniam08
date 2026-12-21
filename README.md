@@ -6,7 +6,7 @@ Soy desarrolladora frontend junior en Tenerife y titulada en Desarrollo de Aplic
 
 ## Tecnologías que uso
 
-![JavaScript, HTML, CSS, TypeScript, React, Git, WordPress y Bootstrap](https://skillicons.dev/icons?i=js,html,css,ts,react,git,wordpress,bootstrap)
+![JavaScript, HTML, CSS, TypeScript, React, Git, WordPress, Bootstrap y Vite](https://skillicons.dev/icons?i=js,html,css,ts,react,git,wordpress,bootstrap,vite)
 
 - **JavaScript, HTML y CSS:** mi [Pokédex de clase](https://github.com/soniam08/pokeapiv2).
 - **TypeScript y React:** mi [Pokédex nueva](https://github.com/soniam08/pokedex-react).
