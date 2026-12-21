@@ -1,30 +1,23 @@
+![Sonia Martínez · Frontend Developer](assets/banner-sonia-github.jpg)
+
 # Hola, soy Sonia
 
-Soy desarrolladora frontend en Tenerife. Me apasiona crear webs y aplicaciones. He trabajado en SPAs y actualmente estoy preparando mi nuevo portfolio.
+Soy desarrolladora frontend junior en Tenerife y titulada en Desarrollo de Aplicaciones Web. Ahora hago prácticas en Itop, donde trabajo con React y TypeScript. He rediseñado un asistente de registro con validación de formularios, navegación entre pasos e interfaz en español e inglés.
 
----
+## Tecnologías que uso
 
-### En qué estoy trabajando
-Ahora mismo estoy haciendo mis prácticas como desarrolladora frontend trabajando con **microfrontends** y utilizando en mi día a día:
-* **Frontend:** React, TypeScript, Umi y Ant Design.
-* **Control de versiones:** Git y Gitea.
+![JavaScript, HTML, CSS, TypeScript, React, Git y WordPress](https://skillicons.dev/icons?i=js,html,css,ts,react,git,wordpress)
 
----
+- **JavaScript, HTML y CSS:** mi [Pokédex de clase](https://github.com/soniam08/pokeapiv2).
+- **TypeScript y React:** mi [Pokédex nueva](https://github.com/soniam08/pokedex-react) y mis prácticas en Itop, donde también uso Umi, Ant Design y Git con Gitea.
+- **WordPress, Divi y Elementor:** maquetación de webs con Divi en Computer Planet y con Elementor en Atecresa.
 
-### Proyectos destacados
+## Proyectos destacados
 
-* **Panel de incidencias**
-  Interfaz de gestión desarrollada con Ant Design que permite crear, buscar, filtrar por estado y prioridad, y actualizar incidencias. Los datos son ficticios y se guardan en el navegador.
+- **[Pokédex](https://github.com/soniam08/pokedex-react):** rehice mi [proyecto de clase](https://github.com/soniam08/pokeapiv2) con React y TypeScript. La original pedía los detalles de 151 Pokémon al cargar. La nueva muestra primero el catálogo y solo consulta las estadísticas al abrir una ficha. También combina búsqueda y filtros y permite guardar favoritos.
+- **[Panel de incidencias](https://github.com/soniam08/panel-de-incidencias):** crea, filtra y actualiza tickets con Ant Design. Los datos son ficticios y los cambios se guardan en el navegador.
+- **[Tiny Plans](https://github.com/soniam08/tiny-plans):** una máquina de cápsulas en 3D que sugiere un plan al girar el pomo. También puedes añadir tus planes.
+- **[Tiny Focus](https://github.com/soniam08/Ratito):** temporizador para concentrarte, con descansos configurables y espacio para anotar el objetivo de la sesión.
+- **[Huchita](https://github.com/soniam08/huchita):** demo de finanzas personales para organizar gastos, cuotas y dinero disponible.
 
-* **Pokédex**
-  * [pokeapiv2](https://github.com/soniam08/pokeapiv2): primera versión hecha como proyecto de clase en JavaScript para aprender a consumir una API.
-  * [pokedex-react](https://github.com/soniam08/pokedex-react): nueva versión en React y TypeScript que combina la búsqueda con el filtro por tipo, permite guardar favoritos y consulta las estadísticas solo al abrir una ficha.
-
-* **Tiny Plans**
-  Una máquina expendedora de cápsulas en 3D para esos días en los que nadie se decide: giras el pomo y te sugiere un plan. También permite guardar tus propios planes.
-
-* **Tiny Focus**
-  Temporizador con pausas configurables y un espacio para anotar en qué te quieres centrar *(el repositorio sigue llamándose Ratito)*.
-
-* **Huchita**
-  Demo de control de finanzas personales para gestionar gastos, cuotas y dinero disponible.
+[LinkedIn](https://www.linkedin.com/in/sonia-mart%C3%ADnez-sergio-757b89193)
