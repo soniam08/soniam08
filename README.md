@@ -6,11 +6,13 @@ Soy desarrolladora frontend junior en Tenerife y titulada en Desarrollo de Aplic
 
 ## Tecnologías que uso
 
-![JavaScript, HTML, CSS, TypeScript, React, Git, WordPress, Bootstrap y Vite](https://skillicons.dev/icons?i=js,html,css,ts,react,git,wordpress,bootstrap,vite)
+![JavaScript, HTML, CSS, TypeScript, React, Git, WordPress, Bootstrap, Vite y Tailwind CSS](https://skillicons.dev/icons?i=js,html,css,ts,react,git,wordpress,bootstrap,vite,tailwind)
 
 - **JavaScript, HTML y CSS:** mi [Pokédex de clase](https://github.com/soniam08/pokeapiv2).
 - **TypeScript y React:** mi [Pokédex nueva](https://github.com/soniam08/pokedex-react).
 - **Bootstrap 5:** mi [Agenda de talleres](https://github.com/soniam08/agenda-talleres), con un listado adaptable al móvil y un panel lateral para consultar y reservar plazas de prueba.
+- **Ant Design:** mi [Panel de incidencias](https://github.com/soniam08/panel-de-incidencias), hecho con React, TypeScript y Vite.
+- **Tailwind CSS:** mi aportación al frontend de [Smart Economato](https://github.com/Pabloohdez/smart-economato-main).
 - **WordPress, Divi y Elementor:** maquetación de webs con Divi en Computer Planet y con Elementor en Atecresa.
 
 ### En prácticas · Itop
