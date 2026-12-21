@@ -9,8 +9,13 @@ Soy desarrolladora frontend junior en Tenerife y titulada en Desarrollo de Aplic
 ![JavaScript, HTML, CSS, TypeScript, React, Git y WordPress](https://skillicons.dev/icons?i=js,html,css,ts,react,git,wordpress)
 
 - **JavaScript, HTML y CSS:** mi [Pokédex de clase](https://github.com/soniam08/pokeapiv2).
-- **TypeScript y React:** mi [Pokédex nueva](https://github.com/soniam08/pokedex-react) y mis prácticas en Itop, donde también uso Umi, Ant Design y Git con Gitea.
+- **TypeScript y React:** mi [Pokédex nueva](https://github.com/soniam08/pokedex-react).
 - **WordPress, Divi y Elementor:** maquetación de webs con Divi en Computer Planet y con Elementor en Atecresa.
+
+### En prácticas · Itop
+
+- **Frontend:** React, TypeScript, Umi y Ant Design en una arquitectura de **microfrontends**.
+- **Entorno y control de versiones:** Docker y Git con Gitea.
 
 ## Proyectos destacados
 
