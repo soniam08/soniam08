@@ -10,6 +10,7 @@ Soy desarrolladora frontend junior en Tenerife y titulada en Desarrollo de Aplic
 
 - **JavaScript, HTML y CSS:** mi [Pokédex de clase](https://github.com/soniam08/pokeapiv2).
 - **TypeScript y React:** mi [Pokédex nueva](https://github.com/soniam08/pokedex-react).
+- **Bootstrap 5:** mi [Agenda de talleres](https://github.com/soniam08/agenda-talleres), con un listado adaptable al móvil y un panel lateral para consultar y reservar plazas de prueba.
 - **WordPress, Divi y Elementor:** maquetación de webs con Divi en Computer Planet y con Elementor en Atecresa.
 
 ### En prácticas · Itop
